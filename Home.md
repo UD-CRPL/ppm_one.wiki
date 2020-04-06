@@ -8,7 +8,7 @@ This is the GitHub available for the manuscript "Accelerating Prediction of Chem
 * Zhao G, Perilla JR, Yufenyuy EL, Meng X, Chen B, Ning J, et al. Mature HIV-1capsid structure by cryo-electron microscopy and all-atom molecular dynamics.Nature. 2013;497(7451):643–646.33. 
 * Kong L, Sochacki KA, Wang H, Fang S, Canagarajah B, Kehr AD, et al.Cryo-EM of the dynamin polymer assembled on lipid membrane. Nature.2018;560(7717):258–262
 
-_Here are some of the learned OpenACC Practices: _
+**Here are some of the learned OpenACC Practices:**
 
 * **Develop a thorough test suite for your application from the start.** OpenACC allows the programmer to make incremental improvements as he/she moves small pieces of code at a time over to the GPU. It will save a lot of headache if the programmer has a simple suite that can easily run after each change to verify that the code is behaving correctly and producing results that one expects
 
