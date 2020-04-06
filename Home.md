@@ -17,4 +17,5 @@ This is the GitHub available for the manuscript "Accelerating Prediction of Chem
 * **Use profiling utilities from the start and often.** One of the things that we have found from PPM and other applications we have since worked on is that GPUs are very complex, applications are very complex, and programmers are not always perfect. Using profilers on a serial code can give anyone a good roadmap of which parts of the code are worth the effort in porting to OpenACC. Profiling a parallel code can give the programmer an idea of where the code can be improved or which parts of the code cannot be improved.
 
 **Acknowledgments**
+
 For this work, we gratefully acknowledge NVIDIA for accessto their PSG Cluster and for the donation of NVIDIA GPU such as Tesla K40 and aGTX Titan X (Maxwell) GPU cards via the NVIDIA hardware grant program. Thismaterial is based upon work supported by the National Science Foundation (NSF)under Grant No. 1814609. The work is also supported by the NIGMS and NIAID(P50GM082251 and P30GM110758). This work used the Extreme Science andEngineering Discovery Environment(XSEDE) supported by NSF grant OCI-1053575
